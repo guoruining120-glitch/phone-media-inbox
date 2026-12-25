@@ -1,0 +1,4 @@
+interface:
+  display_name: "手机素材分月归档"
+  short_description: "预演照片视频分月归档，核对重复与重名冲突，复制后回读校验"
+  default_prompt: "请用 $phone-media-inbox 先预演本地收件目录中的照片和视频，列出重复项和冲突，保留所有原件。"
